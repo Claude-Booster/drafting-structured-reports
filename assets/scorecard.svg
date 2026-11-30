@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Scorecard: 66 of 66 tests passing, SkillSpector static scan zero active findings">
+  <rect width="1200" height="300" fill="#f7f9fc"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="40" y="40" width="340" height="220" rx="10" fill="#0f2742"/>
+    <text x="210" y="140" font-size="84" fill="#ffffff">66/66</text>
+    <text x="210" y="190" font-size="22" fill="#cfe0f2">unit tests passing</text>
+    <text x="210" y="225" font-size="16" fill="#cfe0f2">positive, negative, edge, injection</text>
+    <rect x="430" y="40" width="340" height="220" rx="10" fill="#2fa36b"/>
+    <text x="600" y="140" font-size="84" fill="#ffffff">0</text>
+    <text x="600" y="190" font-size="22" fill="#ffffff">active scan findings</text>
+    <text x="600" y="225" font-size="16" fill="#ffffff">SkillSpector static, full folder</text>
+    <rect x="820" y="40" width="340" height="220" rx="10" fill="#f2a900"/>
+    <text x="990" y="140" font-size="84" fill="#0f2742">6</text>
+    <text x="990" y="190" font-size="22" fill="#0f2742">eval scenarios</text>
+    <text x="990" y="225" font-size="16" fill="#0f2742">tools: Read, Grep, Glob</text>
+  </g>
+</svg>

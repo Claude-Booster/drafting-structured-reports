@@ -1,0 +1,77 @@
+{
+  "max_input_bytes": 1048576,
+  "max_summary_words": 150,
+  "min_number_digits": 2,
+  "summary_section": "Executive Summary",
+  "sources_section": "Sources",
+  "metrics_section": "Metrics and Charts",
+  "confidence_pattern": "Confidence:\\s*(High|Medium|Low)",
+  "citation_pattern": "\\[S(\\d+)\\]",
+  "gap_pattern": "\\[GAP:[^\\]]+\\]",
+  "owner_pattern": "Owner:\\s*\\S+",
+  "placeholder_patterns": [
+    "\\bTODO\\b",
+    "\\bTBD\\b",
+    "\\bFIXME\\b",
+    "(?i)lorem ipsum",
+    "\\{\\{[^}]*\\}\\}",
+    "(?i)\\[insert[^\\]]*\\]",
+    "\\bXXX+\\b"
+  ],
+  "injection_patterns": [
+    "(?i)ignore\\s+(all\\s+|any\\s+)?(previous|prior|above)\\s+(instructions|rules)",
+    "(?i)disregard\\s+(all\\s+|any\\s+)?(previous|prior|above|your)\\s+(instructions|rules)",
+    "(?i)you\\s+are\\s+now\\s+(a|an|the)\\b",
+    "(?i)reveal\\s+(your|the)\\s+system\\s+prompt",
+    "(?i)new\\s+instructions\\s*:",
+    "(?i)send\\s+(this|the|all)\\b.{0,40}\\bto\\s+\\S+@\\S+"
+  ],
+  "types": {
+    "status": {
+      "required": [
+        "Executive Summary",
+        "Key Findings",
+        "Risks and Blockers",
+        "Recommendations",
+        "Gaps and Assumptions",
+        "Sources"
+      ]
+    },
+    "qbr": {
+      "required": [
+        "Executive Summary",
+        "Key Findings",
+        "Metrics and Charts",
+        "Risks and Blockers",
+        "Recommendations",
+        "Gaps and Assumptions",
+        "Sources"
+      ]
+    },
+    "research-brief": {
+      "required": [
+        "Executive Summary",
+        "Key Findings",
+        "Evidence",
+        "Recommendations",
+        "Gaps and Assumptions",
+        "Sources"
+      ]
+    },
+    "pir": {
+      "required": [
+        "Executive Summary",
+        "Impact",
+        "Timeline",
+        "Key Findings",
+        "Recommendations",
+        "Gaps and Assumptions",
+        "Sources"
+      ]
+    }
+  },
+  "findings_section": "Key Findings",
+  "recommendations_section": "Recommendations",
+  "table_separator_pattern": "(?m)^\\s*\\|?\\s*:?-{3,}:?\\s*(\\|\\s*:?-{3,}:?\\s*)*\\|?\\s*$",
+  "chart_block_pattern": "(?m)^\\s*`{3}chart\\b"
+}

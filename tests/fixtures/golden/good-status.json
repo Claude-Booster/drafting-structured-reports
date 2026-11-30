@@ -1,0 +1,11 @@
+{
+  "verdict": "PASS",
+  "type": "status",
+  "counts": {
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "LOW": 0
+  },
+  "gaps_declared": 2,
+  "checks": []
+}

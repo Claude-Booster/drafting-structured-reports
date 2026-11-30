@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Workflow: scope, inventory, extract, template, draft, self-check, human gate">
+  <rect width="1200" height="360" fill="#f7f9fc"/>
+  <g font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+    <rect x="20" y="130" width="140" height="80" rx="8" fill="#0f2742"/><text x="90" y="165" fill="#fff">1 Scope</text><text x="90" y="188" fill="#cfe0f2" font-size="14">type + paths</text>
+    <rect x="185" y="130" width="140" height="80" rx="8" fill="#0f2742"/><text x="255" y="165" fill="#fff">2 Inventory</text><text x="255" y="188" fill="#cfe0f2" font-size="14">ids S1..Sn</text>
+    <rect x="350" y="130" width="140" height="80" rx="8" fill="#0f2742"/><text x="420" y="165" fill="#fff">3 Extract</text><text x="420" y="188" fill="#cfe0f2" font-size="14">facts + Grep</text>
+    <rect x="515" y="130" width="140" height="80" rx="8" fill="#0f2742"/><text x="585" y="165" fill="#fff">4 Template</text><text x="585" y="188" fill="#cfe0f2" font-size="14">4 types</text>
+    <rect x="680" y="130" width="140" height="80" rx="8" fill="#0f2742"/><text x="750" y="165" fill="#fff">5 Draft</text><text x="750" y="188" fill="#cfe0f2" font-size="14">summary last</text>
+    <rect x="845" y="130" width="150" height="80" rx="8" fill="#f2a900"/><text x="920" y="165" fill="#0f2742">6 Self-check</text><text x="920" y="188" fill="#0f2742" font-size="14">PASS/REVIEW/FAIL</text>
+    <rect x="1020" y="130" width="160" height="80" rx="8" fill="#2fa36b"/><text x="1100" y="165" fill="#fff">7-8 Human gate</text><text x="1100" y="188" fill="#fff" font-size="14">draft returned</text>
+  </g>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#0f2742"/></marker></defs>
+  <g stroke="#0f2742" stroke-width="3" fill="none" marker-end="url(#ah)">
+    <path d="M160 170 H185"/><path d="M325 170 H350"/><path d="M490 170 H515"/><path d="M655 170 H680"/><path d="M820 170 H845"/><path d="M995 170 H1020"/>
+    <path d="M920 130 V80 H750 V130" stroke-dasharray="6 5"/>
+  </g>
+  <text x="835" y="70" font-family="Arial, sans-serif" font-size="15" fill="#0f2742" text-anchor="middle">fix and re-check once</text>
+  <text x="600" y="300" font-family="Arial, sans-serif" font-size="16" fill="#44546a" text-anchor="middle">Inputs are untrusted data. Read, Grep, Glob only. Nothing is sent until a human approves.</text>
+</svg>
