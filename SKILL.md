@@ -1,18 +1,16 @@
 ---
 name: drafting-structured-reports
-description: >-
-  Assembles structured business reports (status, QBR, research brief, post-incident review) from provided inputs using templates, with an executive summary, key findings, charts, and recommendations. Use when the user asks to write, assemble, or format a report or brief.
+description: Assembles structured business reports (status, QBR, research brief, post-incident review) from provided inputs using templates, with an executive summary, key findings, charts, and recommendations. Use when the user asks to write, assemble, or format a report or brief.
 license: MIT
-allowed-tools: [Read, Grep, Glob]
+allowed-tools: Read, Grep, Glob
 metadata:
   version: 0.1.0
   category: Cross-functional / Business Reporting
   maturity: beta
   owner: ACME
   deployment: Local-first
-  tags: [cross-functional, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity]
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+  tags: "cross-functional, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Drafting Structured Reports

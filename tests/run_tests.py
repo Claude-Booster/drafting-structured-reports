@@ -326,9 +326,16 @@ def read(path):
     return pathlib.Path(path).read_text(encoding="utf-8")
 
 
+# Hardening files are repository tooling, not part of the skill (see the submission set).
+REPO_INFRA = (".git", ".githooks", ".github", ".gitignore", "CLAUDE.md")
+
+
 def all_files():
     for base, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if d != "__pycache__"]
+        if base == ROOT:
+            dirs[:] = [d for d in dirs if d not in REPO_INFRA]
+            files = [f for f in files if f not in REPO_INFRA]
         for f in files:
             yield os.path.join(base, f)
 
@@ -344,8 +351,8 @@ class TestSkillValidator(unittest.TestCase):
         self.fm = frontmatter(self.text)
 
     def desc(self):
-        m = re.search(r"description:\s*>-\n((?:  .*\n?)+)", self.fm + "\n")
-        return " ".join(l.strip() for l in m.group(1).splitlines())
+        m = re.search(r"(?m)^description:\s*(.+)$", self.fm)
+        return m.group(1).strip()
 
     def test_name(self):
         name = re.search(r"^name:\s*(\S+)$", self.fm, re.M).group(1)
@@ -362,7 +369,8 @@ class TestSkillValidator(unittest.TestCase):
         self.assertIn("Use when", d)
 
     def test_allowed_tools_exact(self):
-        self.assertRegex(self.fm, r"^allowed-tools:\s*\[Read, Grep, Glob\]$".replace("^", "(?m)^"))
+        tools = re.search(r"(?m)^allowed-tools:\s*(.+)$", self.fm).group(1)
+        self.assertEqual([t.strip() for t in tools.split(",")], ["Read", "Grep", "Glob"])
 
     def test_owner_and_license(self):
         self.assertIn("owner: ACME", self.fm)
